@@ -40,3 +40,18 @@ I offer freelance help with Shopify automation script setup, social content supp
 To ask about a service, open an issue here: https://github.com/king00359/king00359/issues
 
 Please include what you need, your timeline, and any relevant links that are safe to share publicly.
+
+## Good starter tasks to ask about
+
+- **Shopify workflow setup:** organize a repetitive product-data or store task and document the steps to run it.
+- **Social content starter:** plan a simple content calendar and draft captions or post ideas for a product or service.
+- **Small automation or documentation:** turn a manual digital workflow into clear step-by-step notes, with a small script where it fits.
+
+## What to include in your issue
+
+1. What you are trying to get done, in plain language.
+2. What you already have (for example, a store, a spreadsheet, or existing posts) — links only if they are safe to share publicly.
+3. Your timeline and what a finished result should look like.
+4. Anything you do not want changed.
+
+Please do not post passwords, API keys, payment details, or private customer data. Scope, price, and timeline are agreed before any work starts.
